@@ -1,0 +1,16 @@
+{
+  "execution_context": {
+    "directory_state": {
+      "pwd": "C:\\Users\\Administrator\\Herd\\nyt",
+      "home": "C:\\Users\\Administrator"
+    },
+    "operating_system": {
+      "platform": "Windows"
+    },
+    "current_time": "2025-08-26T13:45:11Z",
+    "shell": {
+      "name": "pwsh",
+      "version": "5.1.26100.4768"
+    }
+  }
+}
